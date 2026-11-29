@@ -3,7 +3,7 @@ CAT = B + 'img/catalog/'
 S = [
  dict(slug='vinyl-pvc-fence-installation', ag='Vinyl & PVC Fence', hero='pvc', tag='PVC vinyl', label='Vinyl',
       title='Vinyl Fence & PVC Fence Installation in Broward County, FL',
-      desc='Vinyl fence and PVC fence installation in Broward County: privacy, horizontal, louvered & shadowbox, plus vinyl fence gates. Free estimate: (754) 208-9268.',
+      desc='Vinyl fence and PVC fence installation in Broward County: privacy, horizontal, louvered & shadowbox, plus vinyl fence gates. Free estimate: (954) 371-4879.',
       kicker='Vinyl fencing &#183; Broward County, FL',
       h1='Vinyl fence &amp; PVC fence installation <em>in Broward County.</em>',
       sub='White or tan vinyl privacy fences and matching gates, measured, permitted and installed by our own crew.',
@@ -32,7 +32,7 @@ S = [
            ('How long does installation take?', 'Most homes take 1 to 3 days once the permit is approved.')]),
  dict(slug='aluminum-pool-fence-installation', ag='Aluminum & Pool Fence', hero='alu', tag='Aluminum', label='Metal and aluminum',
       title='Metal, Aluminum & Pool Fences in Broward County, FL',
-      desc='Metal fence installation in Broward: aluminum, sheet metal privacy panels, galvanized chain-link (wire mesh) and pool fences. Free estimate: (754) 208-9268.',
+      desc='Metal fence installation in Broward: aluminum, sheet metal privacy panels, galvanized chain-link (wire mesh) and pool fences. Free estimate: (954) 371-4879.',
       kicker='Metal fencing &#183; Broward County, FL',
       h1='Metal fence &amp; aluminum fence installation <em>in Broward County.</em>',
       sub='Aluminum and pool fences, sheet metal privacy panels and galvanized chain-link, measured, permitted and installed by our own crew.',
@@ -65,7 +65,7 @@ S = [
            ('Do you install metal gates?', 'Yes. Walk gates, double driveway gates and custom metal gates.')]),
  dict(slug='wood-fence-installation', ag='Wood & Chain Link Fence', hero='wood', tag='Wood',
       title='Wood Fence Company in South Florida | Florida Fence Solution',
-      desc='Wood fence company in South Florida: horizontal, shadowbox, board-on-board & ranch pine fences in Broward. Permits handled. Free estimate: (754) 208-9268.',
+      desc='Wood fence company in South Florida: horizontal, shadowbox, board-on-board & ranch pine fences in Broward. Permits handled. Free estimate: (954) 371-4879.',
       kicker='Wood fences &#183; South Florida',
       h1='Wood fence company <em>for South Florida homes.</em>',
       sub='Horizontal, shadowbox, board-on-board and ranch-style pine fences, measured, permitted and built on site by our own crew across Broward County.',
@@ -92,16 +92,16 @@ S = [
            ('Is wood cheaper than PVC?', 'Yes, wood usually costs less up front. PVC costs more but needs almost no maintenance.'),
            ('Do you stain or seal wood fences?', 'Yes, we can seal or stain the fence after installation to protect it from sun and rain.'),
            ('Do you build horizontal wood fences?', 'Yes. Horizontal wood is one of our most requested modern styles.'),
-           ('Where do you install wood fences in South Florida?', 'Across Broward County, including Hollywood, Fort Lauderdale, Pembroke Pines, Miramar, Davie, Weston, Coral Springs and Plantation, plus Miami Gardens.'),
+           ('Where do you install wood fences in South Florida?', 'Across Broward County, including Hollywood, Fort Lauderdale, Pembroke Pines, Miramar, Davie, Weston, Coral Springs and Plantation.'),
            ('Do I need a permit for a wood fence?', 'In almost every Broward city, yes. We file the permit and schedule the final inspection. <a href="/fence-permit-broward-county">More on fence permits</a>.')]),
  dict(slug='chain-link-fence-installation', ag='Wood & Chain Link Fence', hero='chain', tag='Chain-link',
       title='Chain Link Fences in Broward County | Florida Fence Solution',
-      desc='Black and galvanized chain-link fence installation in Broward County, FL, with privacy slats. Residential & commercial. Free estimate: (754) 208-9268.',
+      desc='Black and galvanized chain-link fence installation in Broward County, FL, with privacy slats. Residential & commercial. Free estimate: (954) 371-4879.',
       h1='Chain-link fence installation <em>for homes and businesses.</em>',
       sub='Black vinyl-coated or galvanized chain-link, with optional privacy slats. Fast, secure and budget-friendly.',
       h2='Secure, affordable chain-link fencing',
       body=['Chain-link is the most cost-effective way to secure a yard, a pool equipment area or a commercial lot. Black vinyl-coated chain-link blends into landscaping and resists corrosion better than plain galvanized.',
-            'We install residential and commercial chain-link with walk gates, double drive gates and privacy slats when you want to block the view. We also replace old, rusted chain-link fences across Miramar, Miami Gardens and Hollywood.'],
+            'We install residential and commercial chain-link with walk gates, double drive gates and privacy slats when you want to block the view. We also replace old, rusted chain-link fences across Miramar, Hollywood and the rest of Broward County.'],
       styles=['Black vinyl-coated', 'Galvanized', 'Privacy slats', 'Walk &amp; drive gates', 'Commercial lots', 'Old fence replacement'],
       gal=[('chain-link/chain-link-black-chain-link-02', 'Black chain-link'), ('chain-link/chain-link-black-chain-link-with-privacy-slats-01', 'Black chain-link with privacy slats'), ('chain-link/chain-link-black-chain-link-with-privacy-slats-03', 'Privacy slats'), ('chain-link/chain-link-galvanized-chain-link-04', 'Galvanized chain-link')],
       cost=['Linear feet and height', 'Black coated vs. galvanized', 'Privacy slats', 'Gates and removal of the old fence'],
@@ -111,7 +111,7 @@ S = [
            ('Can you replace my old chain-link fence?', 'Yes. We remove and haul away the old fence and install the new one.')]),
  dict(slug='fence-repair', ag='Fence Repair', hero='alley', tag='Repair',
       title='Fence Repair in Broward County | Florida Fence Solution',
-      desc='Fence repair in Broward County, FL: storm damage, leaning posts, broken panels and gates for wood, PVC, aluminum and chain-link. Call (754) 208-9268.',
+      desc='Fence repair in Broward County, FL: storm damage, leaning posts, broken panels and gates for wood, PVC, aluminum and chain-link. Call (954) 371-4879.',
       h1='Fence repair <em>after storms, wear or accidents.</em>',
       sub='Leaning posts, broken panels, sagging gates and storm damage. We repair wood, PVC, aluminum and chain-link fences.',
       h2='Fix it right instead of replacing it all',
@@ -129,7 +129,7 @@ S = [
 
 def spage(s):
     area = s.get('area', 'Broward County')
-    wa = "https://wa.me/17542089268?text=" + ("Hi! I'd like a free estimate for " + s['tag'].lower() + " fence work.").replace(' ', '%20')
+    wa = "https://wa.me/19543714879?text=" + ("Hi! I'd like a free estimate for " + s['tag'].lower() + " fence work.").replace(' ', '%20')
     gal = ''.join(f'<figure class="slide"><a href="{CAT}{f}.webp" target="_blank" rel="noopener"><img src="{CAT}{f}-sm.webp" alt="{cap} by Florida Fence Solution in {area}" loading="lazy" decoding="async" width="640" height="480"></a><figcaption>{cap}</figcaption></figure>' for f, cap in s['gal'])
     chips = ''.join(f'<li>{x}</li>' for x in s['styles'])
     faqs = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in s['faq'] + [
@@ -145,7 +145,7 @@ def spage(s):
 <span class="kicker">{s.get('kicker', s['tag'] + ' fences &#183; Broward County, FL')}</span>
 <h1>{s['h1']}</h1>
 <p class="sub">{s['sub']}</p>
-<div class="ctas"><a class="btn btn-accent" href="/#estimate">Get a free estimate <span class="arr" aria-hidden="true">&#8594;</span></a><a class="btn btn-glass" href="tel:+17542089268">Call (754) 208-9268</a></div>
+<div class="ctas"><a class="btn btn-accent" href="/#estimate">Get a free estimate <span class="arr" aria-hidden="true">&#8594;</span></a><a class="btn btn-glass" href="tel:+19543714879">Call (954) 371-4879</a></div>
 <a class="rating" href="/#reviews"><b>5.0</b><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>17 Google reviews</span></a>
 </div></div></section>
 <div id="quote" class="q-anchor"></div>
@@ -173,7 +173,7 @@ def spage(s):
 
 <section class="estimate"><div class="wrap">
 <div><span class="kicker">Free estimate</span><h2>Get your {s.get('label', s['tag']).lower()} fence quote</h2><p class="lead">Takes a minute. We answer the same day. Hablamos espa&#241;ol.</p>
-<div class="ctas" style="margin-top:24px"><a class="btn btn-accent" href="/#estimate">Request an estimate <span class="arr" aria-hidden="true">&#8594;</span></a><a class="btn btn-dark" href="tel:+17542089268">Call (754) 208-9268</a><a class="btn btn-dark" href="{wa}" target="_blank" rel="noopener">WhatsApp</a></div></div>
+<div class="ctas" style="margin-top:24px"><a class="btn btn-accent" href="/#estimate">Request an estimate <span class="arr" aria-hidden="true">&#8594;</span></a><a class="btn btn-dark" href="tel:+19543714879">Call (954) 371-4879</a><a class="btn btn-dark" href="{wa}" target="_blank" rel="noopener">WhatsApp</a></div></div>
 <div class="near"><span class="kicker">More services</span><h3 style="margin-bottom:12px">We also install</h3>{others}<h3 style="margin:20px 0 12px">Areas we serve</h3>{cities}</div>
 </div></section>
 
@@ -185,7 +185,7 @@ SITE = 'https://www.floridafencesolution.com'
 def ld(s, city):
     strip = lambda t: re.sub('<[^>]+>', '', t)
     faq = s['faq'] + [('Are you licensed and insured?', 'Yes. Florida Fence Solution is licensed and insured, family-owned and based in Hollywood, FL.')]
-    biz = {'@type': 'HomeAndConstructionBusiness', '@id': SITE + '/#business', 'name': 'Florida Fence Solution LLC', 'url': SITE + '/', 'telephone': '+1-754-208-9268',
+    biz = {'@type': 'HomeAndConstructionBusiness', '@id': SITE + '/#business', 'name': 'Florida Fence Solution LLC', 'url': SITE + '/', 'telephone': '+1-954-371-4879',
            'address': {'@type': 'PostalAddress', 'streetAddress': '1331 N 70th Way', 'addressLocality': 'Hollywood', 'addressRegion': 'FL', 'postalCode': '33024', 'addressCountry': 'US'}}
     svc = {'@context': 'https://schema.org', '@type': 'Service', 'name': strip(s['h1']).split(' after')[0].strip(), 'serviceType': 'Fence repair',
            'url': f'{SITE}/{s["slug"]}', 'provider': biz, 'areaServed': {'@type': 'City', 'name': city + ', FL'}}
@@ -196,7 +196,7 @@ L = [
  dict(slug='fence-repair-fort-lauderdale-fl', ag='Fence Repair', hero='louver', tag='Repair', area='Fort Lauderdale, FL', alt_verb='repaired',
       kicker='Fence repair &#183; Fort Lauderdale, FL',
       title='Fence Repair in Fort Lauderdale, FL | Florida Fence Solution',
-      desc='Fence repair in Fort Lauderdale, FL: leaning posts, broken panels, sagging gates and storm damage on wood, PVC, aluminum & chain-link. Call (754) 208-9268.',
+      desc='Fence repair in Fort Lauderdale, FL: leaning posts, broken panels, sagging gates and storm damage on wood, PVC, aluminum & chain-link. Call (954) 371-4879.',
       h1='Fence repair in Fort Lauderdale, FL <em>after storms, salt air and wear.</em>',
       sub='Leaning posts, broken panels, gates that won\'t latch and storm damage. We repair wood, PVC vinyl, aluminum, Durafence and chain-link fences across Fort Lauderdale.',
       h2='Fort Lauderdale fence repair, done to last',

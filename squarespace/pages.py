@@ -29,7 +29,7 @@ PCSS = '''<style>
 .ffs .map-static img{width:100%;height:auto;display:block}
 </style>'''
 
-WA = "https://wa.me/17542089268?text=Hi!%20I'd%20like%20a%20free%20fence%20estimate."
+WA = "https://wa.me/19543714879?text=Hi!%20I'd%20like%20a%20free%20fence%20estimate."
 CITY = {c['name']: f'/fence-company-{c["slug"]}-fl' for c in C}
 
 def svc_list():
@@ -163,7 +163,7 @@ POSTS = [
 PAGES = [
  dict(slug='residential-fence-solutions', nav='Residential Fence Solutions', hero='louver', kicker='Fences &#183; South Florida',
   title='Residential Fences, South Florida | Florida Fence Solution',
-  desc='Residential and custom fence solutions in Broward County and South Florida: PVC vinyl, aluminum, Durafence, wood and chain-link. Free estimate: (754) 208-9268.',
+  desc='Residential and custom fence solutions in Broward County and South Florida: PVC vinyl, aluminum, Durafence, wood and chain-link. Free estimate: (954) 371-4879.',
   h1='Residential fence solutions <em>for South Florida homes.</em>',
   sub='Privacy, pool safety, security or curb appeal: we design, permit and install the right fence for your home.',
   body=lambda: f'''<p>Florida Fence Solution is a family-owned fence contractor based in Hollywood, FL. We install residential and custom fences across Broward County and South Florida, with our own crew, the permit handled and a clean job site when we leave.</p>
@@ -207,23 +207,23 @@ PAGES = [
        ('Do you remove the old fence?', 'Yes. We can remove and haul away your old fence as part of the job.')]),
  dict(slug='service-areas', nav='Service Areas', hero='chain', kicker='Areas &#183; Broward County',
   title='Fence Service Areas in Broward & South Florida',
-  desc='Local fence contractor serving South Florida: Hollywood, Fort Lauderdale, Pembroke Pines, Miramar, Davie, Weston, Coral Springs, Plantation, Miami Gardens and all of Broward.',
+  desc='Local fence contractor serving South Florida: Hollywood, Fort Lauderdale, Pembroke Pines, Miramar, Davie, Weston, Coral Springs, Plantation and all of Broward County.',
   h1='Your local fence contractor <em>in South Florida.</em>',
-  sub='Based in Hollywood, FL. Serving all of Broward County, plus Miami Gardens.',
+  sub='Based in Hollywood, FL. Serving all of Broward County.',
   body=lambda: f'''<p>We are a local fence company, not a national lead service. Our shop is at 1331 N 70th Way in Hollywood, and our own crew installs every fence. That keeps estimates fast and quality consistent across South Florida.</p>
 <h2>Cities with local pages</h2><div class="city-list">{''.join(f'<a href="{u}">Fence company in {n}</a>' for n, u in CITY.items())}</div>
 <h2>We also serve</h2><div class="city-list">{''.join(f'<span>{n}</span>' for n in ['Parkland', 'Sunrise', 'Cooper City', 'Southwest Ranches', 'Lauderhill', 'Pompano Beach', 'Deerfield Beach'])}</div>
-<p style="margin-top:16px">Not on the list? If you are in Broward County or nearby, call us at <a href="tel:+17542089268">(754) 208-9268</a>.</p>
+<p style="margin-top:16px">Not on the list? If you are in Broward County or nearby, call us at <a href="tel:+19543714879">(954) 371-4879</a>.</p>
 <a class="map-static" href="https://maps.google.com/?cid=273622298774698385" target="_blank" rel="noopener" aria-label="Open Florida Fence Solution in Google Maps"><img src="{B}img/map-hollywood.webp" srcset="{B}img/map-hollywood.webp 1280w, {B}img/map-hollywood-2560.webp 2560w" sizes="(max-width:1280px) 100vw, 1280px" width="1280" height="420" loading="lazy" decoding="async" alt="Map: Florida Fence Solution, 1331 N 70th Way, Hollywood, FL 33024"></a>
 <p class="meta">Map data &#169; OpenStreetMap contributors</p>''',
   faq=[('Do you charge extra to travel?', 'Not within Broward County. Estimates are free.'),
-       ('Do you work in Miami-Dade?', 'We serve Miami Gardens and nearby areas close to our Hollywood shop.')]),
+       ('Which cities do you cover?', 'All of Broward County. If you are close to the county line, call us and we will tell you.')]),
  dict(slug='fence-faq', nav='Fence FAQ', hero='wood', kicker='FAQ &#183; Straight answers',
   title='Fence FAQ: Cost, Permits, Materials | Florida Fence Solution',
   desc='Answers to common fence questions in Broward County: permits, HOA, installation time, best materials for Florida, pool fences, repairs and estimates.',
   h1='Fence questions, <em>straight answers.</em>',
   sub='Everything Broward homeowners ask us before installing a fence.',
-  body=lambda: '<p>Can\'t find your question? Call <a href="tel:+17542089268">(754) 208-9268</a> or send us a WhatsApp. Hablamos espa&#241;ol.</p>',
+  body=lambda: '<p>Can\'t find your question? Call <a href="tel:+19543714879">(954) 371-4879</a> or send us a WhatsApp. Hablamos espa&#241;ol.</p>',
   faq=[('Do you handle fence permits?', 'Yes. We pull the permit with your city and build to code, HOA rules included. <a href="/fence-permit-broward-county">More on permits</a>.'),
        ('How long does an install take?', 'Most homes take 1 to 3 days once the permit is approved.'),
        ('How much does a fence cost?', 'It depends on material, height, length, gates and whether we remove an old fence. We give you a free written estimate after measuring on site.'),
@@ -234,7 +234,7 @@ PAGES = [
        ('Do you repair fences?', 'Yes, wood, PVC, aluminum and chain-link. <a href="/fence-repair">Fence repair</a>.'),
        ('How do I clean my fence?', 'Mild soap, water and a soft brush for most materials. <a href="/how-to-clean-a-fence-in-florida">Cleaning guide</a>.'),
        ('Do you remove the old fence?', 'Yes, we remove and haul it away.'),
-       ('Which areas do you serve?', 'All of Broward County plus Miami Gardens. <a href="/service-areas">Service areas</a>.'),
+       ('Which areas do you serve?', 'All of Broward County. <a href="/service-areas">Service areas</a>.'),
        ('Are you licensed and insured?', 'Yes. Licensed and insured, family-owned, based in Hollywood, FL.'),
        ('&#191;Hablan espa&#241;ol?', 'S&#237;. Atendemos en espa&#241;ol y en ingl&#233;s.')]),
 ]
@@ -250,7 +250,7 @@ def gpage(p, extra=''):
 <span class="kicker">{p['kicker']}</span>
 <h1>{p['h1']}</h1>
 <p class="sub">{p['sub']}</p>
-<div class="ctas"><a class="btn btn-accent" href="/#estimate">Get a free estimate <span class="arr" aria-hidden="true">&#8594;</span></a><a class="btn btn-glass" href="tel:+17542089268">Call (754) 208-9268</a></div>
+<div class="ctas"><a class="btn btn-accent" href="/#estimate">Get a free estimate <span class="arr" aria-hidden="true">&#8594;</span></a><a class="btn btn-glass" href="tel:+19543714879">Call (954) 371-4879</a></div>
 </div></div></section>
 <section><div class="wrap"><div class="article">{extra}{body}</div></div></section>
 <section id="faq" class="dark"><div class="wrap faq-grid">
@@ -258,7 +258,7 @@ def gpage(p, extra=''):
 <div class="faq">{faqs}</div></div></section>
 <section class="estimate"><div class="wrap">
 <div><span class="kicker">Free estimate</span><h2>Get your fence quote</h2><p class="lead">Takes a minute. We answer the same day. Hablamos espa&#241;ol.</p>
-<div class="ctas" style="margin-top:24px"><a class="btn btn-accent" href="/#estimate">Request an estimate <span class="arr" aria-hidden="true">&#8594;</span></a><a class="btn btn-dark" href="tel:+17542089268">Call (754) 208-9268</a><a class="btn btn-dark" href="{WA}" target="_blank" rel="noopener">WhatsApp</a></div></div>
+<div class="ctas" style="margin-top:24px"><a class="btn btn-accent" href="/#estimate">Request an estimate <span class="arr" aria-hidden="true">&#8594;</span></a><a class="btn btn-dark" href="tel:+19543714879">Call (954) 371-4879</a><a class="btn btn-dark" href="{WA}" target="_blank" rel="noopener">WhatsApp</a></div></div>
 <div class="near"><span class="kicker">Services</span><h3 style="margin-bottom:12px">Fences we install</h3>{SVC_LINKS}<h3 style="margin:20px 0 12px">Guides</h3><a href="/blog">Fence blog</a><a href="/fence-faq">Fence FAQ</a></div>
 </div></section>
 {foot(WA)}

@@ -49,8 +49,8 @@ C = [
       local='Near the beach, salt air eats through untreated steel and cheap hardware fast. East of US-1 we usually recommend aluminum or PVC with stainless fasteners; west of I-95, wood and shadowbox privacy fences are just as popular.',
       faq=[('Do I need a permit for a fence in Hollywood, FL?','Yes. Most new fences in Hollywood need a permit from the city\'s building department. We prepare the drawings, file the permit and schedule the final inspection for you.'),
            ('How fast can you start in Hollywood?','Hollywood is our home base, so estimates are usually within a few days. Install starts once the permit is approved.'),
-           ('Where is your shop in Hollywood?','1331 N 70th Way, Hollywood, FL 33024. We are open Monday to Saturday, 8 AM to 6 PM. Call (754) 208-9268 to book a free on-site estimate.')],
-      desc='Fence company in Hollywood, FL with a local shop on N 70th Way. Wood, PVC, aluminum, chain-link & Durafence. Permits handled. Free estimate: (754) 208-9268.',
+           ('Where is your shop in Hollywood?','1331 N 70th Way, Hollywood, FL 33024. We are open Monday to Saturday, 8 AM to 6 PM. Call (954) 371-4879 to book a free on-site estimate.')],
+      desc='Fence company in Hollywood, FL with a local shop on N 70th Way. Wood, PVC, aluminum, chain-link & Durafence. Permits handled. Free estimate: (954) 371-4879.',
       more=more('Hollywood fence guide', 'Your local fencing contractor in Hollywood, FL', [
         'Looking for fencing contractors in Hollywood? Florida Fence Solution is a licensed and insured, family-owned fence company with its shop at 1331 N 70th Way, Hollywood, FL 33024. We measure, quote, permit and install with our own crew, and we are open Monday to Saturday, 8 AM to 6 PM.',
         '<h3>Which fence fits your part of Hollywood</h3>',
@@ -72,7 +72,7 @@ C = [
            ('Do you install pool fences in Fort Lauderdale?','Yes. We install pool safety fences and self-closing gates built to Florida pool barrier requirements.'),
            ('Who issues fence permits in Fort Lauderdale?','Inside city limits, the City of Fort Lauderdale issues the building permit, not Broward County. We prepare the drawings, file the permit and schedule the final inspection.'),
            ('How long does a fence installation take in Fort Lauderdale?','Most residential fences take 1 to 3 days to install once the permit is approved. The permit and any HOA approval usually take longer than the install itself.')],
-      desc='Fence company in Fort Lauderdale, FL: aluminum, Durafence, PVC, wood & chain-link for canal-front homes. Permits handled. Free estimate: (754) 208-9268.',
+      desc='Fence company in Fort Lauderdale, FL: aluminum, Durafence, PVC, wood & chain-link for canal-front homes. Permits handled. Free estimate: (954) 371-4879.',
       more=more('Fort Lauderdale fence guide', 'How to choose a fence company in Fort Lauderdale', [
         'Florida Fence Solution is a licensed and insured, family-owned fence contractor based just south of Fort Lauderdale, in Hollywood. We install aluminum, Durafence, PVC vinyl, wood and chain-link fences across Fort Lauderdale with our own crew, pull the permit with the city and schedule the final inspection. Whoever you hire, ask three things: who pulls the permit, who actually builds the fence, and what the written quote includes.',
         '<h3>Which fence holds up best in Fort Lauderdale</h3>',
@@ -120,11 +120,6 @@ C = [
       local='Plantation Acres properties often need long fence runs and wide driveway gates; inside the gated communities, PVC and aluminum are the norm.',
       faq=[('Do you install driveway gates in Plantation?','Yes. We build single and double driveway gates in wood, aluminum and PVC.'),
            ('Do you work in Plantation Acres?','Yes. We regularly fence large lots in Plantation Acres.')]),
- dict(slug='miami-gardens', name='Miami Gardens', hero='chain', hoods='Andover, Norwood, Carol City, Rolling Oaks and Lake Lucerne',
-      angle='Just south of the Broward line, Miami Gardens is close to our Hollywood shop. We install security, privacy and chain-link fences for homes and businesses.',
-      local='Security is the top request in Miami Gardens: black chain-link, aluminum and solid privacy fences with lockable gates.',
-      faq=[('Do you serve Miami Gardens even though it is in Miami-Dade?','Yes. Miami Gardens is close to our Hollywood shop and we serve it regularly.'),
-           ('Do you install commercial fences in Miami Gardens?','Yes. We install chain-link and security fences for businesses and lots.')]),
 ]
 
 def img(key, cls='', sizes='100vw', eager=False):
@@ -133,7 +128,7 @@ def img(key, cls='', sizes='100vw', eager=False):
     mid = {'louver': '', 'crew': f', {B}{base}-700.webp 700w'}.get(key, f', {B}{base}-800.webp 800w')
     return f'<img src="{B}{base}-480.webp" srcset="{B}{base}-480.webp 480w{mid}, {B}{base}.webp {big}w" sizes="{sizes}" alt="" {"fetchpriority=\"high\"" if eager else "loading=\"lazy\" decoding=\"async\""} width="1200" height="900">'
 
-HCALL = '<a class="btn btn-glass h-call" href="tel:+17542089268"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><span class="long">(754) 208-9268</span><span class="short">Call</span></a>'
+HCALL = '<a class="btn btn-glass h-call" href="tel:+19543714879"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><span class="long">(954) 371-4879</span><span class="short">Call</span></a>'
 
 HEAD = f'''<header class="site-header"><div class="wrap"><a class="logo" href="/" aria-label="Florida Fence Solution, home"><img src="{B}img/logo.png" alt="Florida Fence Solution" width="69" height="44"></a>
 <nav aria-label="Main"><ul><li><a href="/residential-fence-solutions">Fences</a></li><li><a href="/fence-company-reviews">Reviews</a></li><li><a href="/fence-installation-process">Process</a></li><li><a href="/service-areas">Areas</a></li><li><a href="/fence-faq">FAQ</a></li><li><a href="/blog">Blog</a></li></ul></nav>
@@ -146,12 +141,12 @@ SVC_LINKS = ''.join(f'<a href="/{u}">{t}</a>' for u, t in SVC_NAV)
 def foot(wa):
     return f'''<div class="ffs-foot"><div class="wrap">
 <div><a class="logo" href="/" aria-label="Back to home"><img src="{B}img/logo.png" alt="Florida Fence Solution" width="69" height="44" loading="lazy" decoding="async"></a><p>Family-owned fence contractor in Broward County, FL.<br>1331 N 70th Way, Hollywood, FL 33024. Hablamos espa&#241;ol.</p></div>
-<div><h4>Contact</h4><a href="tel:+17542089268">(754) 208-9268</a><a href="https://wa.me/17542089268" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:floresfloridafencing@gmail.com">Email</a></div>
+<div><h4>Contact</h4><a href="tel:+19543714879">(954) 371-4879</a><a href="https://wa.me/19543714879" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:floresfloridafencing@gmail.com">Email</a><a href="/cercas-en-broward" lang="es">En espa&#241;ol</a></div>
 <div><h4>Services</h4>{SVC_LINKS}</div>
 <div><h4>Hours</h4><p>Mon&#8211;Sat<br>8 AM&#8211;6 PM</p></div>
 <div class="copy">&#169; 2026 Florida Fence Solution LLC</div></div></div>
 <a class="wa-float" href="{wa}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="30" height="30" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.5L3 29l6.9-1.8c1.9 1 4 1.6 6.1 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3z"/></svg></a>
-<nav class="mobile-bar" aria-label="Quick contact"><a href="tel:+17542089268">Call</a><a href="{wa}" target="_blank" rel="noopener">WhatsApp</a></nav>'''
+<nav class="mobile-bar" aria-label="Quick contact"><a href="tel:+19543714879">Call</a><a href="{wa}" target="_blank" rel="noopener">WhatsApp</a></nav>'''
 
 def page(c):
     n = c['name']
@@ -160,7 +155,7 @@ def page(c):
     faqs = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in c['faq'] + [
         ('Are you licensed and insured?', 'Yes. Florida Fence Solution is licensed and insured, family-owned and based in Hollywood, FL.'),
         ('How much does a fence cost in ' + n + '?', 'It depends on material, height and length. We give you a free written estimate after measuring on site.')])
-    wa = "https://wa.me/17542089268?text=" + ("Hi! I'd like a free fence estimate in " + n + ".").replace(' ', '%20')
+    wa = "https://wa.me/19543714879?text=" + ("Hi! I'd like a free fence estimate in " + n + ".").replace(' ', '%20')
     alt = f'Fence installed by Florida Fence Solution in {n}, FL'
     return f'''<div class="ffs">
 {HEAD}
@@ -169,7 +164,7 @@ def page(c):
 <span class="kicker">Fence contractor &#183; {n}, FL</span>
 <h1>Fence company in {n}, FL <em>built for Florida weather.</em></h1>
 <p class="sub">{c['angle']}</p>
-<div class="ctas"><a class="btn btn-accent" href="/#estimate">Get a free estimate <span class="arr" aria-hidden="true">&#8594;</span></a><a class="btn btn-glass" href="tel:+17542089268">Call (754) 208-9268</a></div>
+<div class="ctas"><a class="btn btn-accent" href="/#estimate">Get a free estimate <span class="arr" aria-hidden="true">&#8594;</span></a><a class="btn btn-glass" href="tel:+19543714879">Call (954) 371-4879</a></div>
 <a class="rating" href="/#reviews"><b>5.0</b><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>17 Google reviews</span></a>
 </div></div></section>
 <div id="quote" class="q-anchor"></div>
@@ -200,7 +195,7 @@ def page(c):
 
 <section class="estimate"><div class="wrap">
 <div><span class="kicker">Free estimate</span><h2>Get your {n} fence quote</h2><p class="lead">Takes a minute. We answer the same day. Hablamos espa&#241;ol.</p>
-<div class="ctas" style="margin-top:24px"><a class="btn btn-accent" href="/#estimate">Request an estimate <span class="arr" aria-hidden="true">&#8594;</span></a><a class="btn btn-dark" href="tel:+17542089268">Call (754) 208-9268</a><a class="btn btn-dark" href="{wa}" target="_blank" rel="noopener">WhatsApp</a></div></div>
+<div class="ctas" style="margin-top:24px"><a class="btn btn-accent" href="/#estimate">Request an estimate <span class="arr" aria-hidden="true">&#8594;</span></a><a class="btn btn-dark" href="tel:+19543714879">Call (954) 371-4879</a><a class="btn btn-dark" href="{wa}" target="_blank" rel="noopener">WhatsApp</a></div></div>
 <div class="near"><span class="kicker">Nearby areas</span><h3 style="margin-bottom:12px">We also build fences in</h3>{near}<a href="/#areas">All of Broward County</a></div>
 </div></section>
 
@@ -215,9 +210,10 @@ for c in C:
     assert html.count('<div') == html.count('</div'), c['slug']
     open(f'cities/{c["slug"]}.html', 'w').write(html)
     meta.append(dict(slug=f'fence-company-{c["slug"]}-fl', title=(t if len(t := f'Fence Company in {c["name"]}, FL | Florida Fence Solution') <= 60 else t.replace(' in ', ' ', 1)),
-        desc=c.get('desc') or f'Licensed & insured fence contractor in {c["name"]}, FL. Wood, PVC vinyl, aluminum, chain-link & Durafence. Permits & HOA handled. Free estimate: (754) 208-9268.'))
+        desc=c.get('desc') or f'Licensed & insured fence contractor in {c["name"]}, FL. Wood, PVC vinyl, aluminum, chain-link & Durafence. Permits & HOA handled. Free estimate: (954) 371-4879.'))
 json.dump(meta, open('cities/meta.json', 'w'), indent=1)
 open('cities/preview.html','w').write('<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0">'+open('cities/hollywood.html').read()+'</body></html>')
 print([len(open(f'cities/{c["slug"]}.html').read()) for c in C])
 exec(open('services.py').read())
 exec(open('pages.py').read())
+exec(open('es.py').read())
