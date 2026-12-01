@@ -40,7 +40,7 @@ css = re.sub(r'url\((?!["\']?(https?:|data:))["\']?([^)"\']+)["\']?\)', lambda m
 
 extra = '''
 /* --- Squarespace host --- */
-#header,.header,#footer-sections,.sqs-announcement-bar-dropzone{display:none!important}
+body:not(.sqs-edit-mode-active) #header,body:not(.sqs-edit-mode-active) .header,body:not(.sqs-edit-mode-active) #footer-sections,.sqs-announcement-bar-dropzone{display:none!important}
 .page-section:has(.ffs){padding:0!important;min-height:0!important}
 .page-section:has(.ffs) .section-background{display:none}
 .page-section:has(.ffs) .content-wrapper{padding:0!important;max-width:none!important}
