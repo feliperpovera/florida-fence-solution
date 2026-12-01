@@ -45,10 +45,10 @@ Local fence contractor serving South Florida: Hollywood, Fort Lauderdale, Pembro
 Do you need a permit to build a fence in Broward County, FL? What cities ask for, HOA approval, inspections and timelines, from a local fence contractor.
 ```
 
-## Página duplicada: /new-home
-Ahrefs la encuentra en el sitemap, pero su canonical apunta a la portada. Parece un borrador de la portada.
-1. **Pages** → busca **new-home** → **Settings** → pestaña **SEO** → activa **Hide page from search results**.
-2. Si ya no se usa, puedes deshabilitarla (**Disable page**). No la borres sin revisar antes que no tenga nada que necesites.
+## /new-home: no tocar
+Es la página que Squarespace usa como portada; por eso su canonical apunta a /. Ocultarla de los buscadores escondería la portada. El aviso de Ahrefs se deja.
+
+**Estado:** las 7 descripciones se pegaron el 1 dic de 2026 y están en vivo.
 
 ## No requiere acción
 - **/cart** sin descripción: es la página de carrito de Squarespace.
