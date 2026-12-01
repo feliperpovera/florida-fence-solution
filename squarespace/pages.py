@@ -73,7 +73,7 @@ POSTS = [
        ('Will pressure washing damage my fence?', 'High pressure up close can etch vinyl and splinter wood. Use a low setting, a wide fan tip and keep the nozzle at a distance.')]),
  dict(slug='fence-permit-broward-county', hero='alley', tag='Permits', date='October 20, 2026',
   title='Broward County Fence Permits | Florida Fence Solution',
-  desc='Do you need a permit to build a fence in Broward County, FL? What cities usually ask for, HOA approval, inspections and how long it takes. Explained by a local fence contractor.',
+  desc='Do you need a permit to build a fence in Broward County, FL? What cities ask for, HOA approval, inspections and timelines, from a local fence contractor.',
   h1='Do you need a fence permit <em>in Broward County?</em>',
   sub='Short answer: almost always. Here is what the permit involves and how we handle it for you.',
   body='''<p>In nearly every Broward city, including Hollywood, Fort Lauderdale, Pembroke Pines, Miramar, Davie, Weston, Coral Springs and Plantation, a new fence needs a building permit. Unincorporated areas go through Broward County. Replacing an existing fence usually needs one too.</p>
@@ -207,7 +207,7 @@ PAGES = [
        ('Do you remove the old fence?', 'Yes. We can remove and haul away your old fence as part of the job.')]),
  dict(slug='service-areas', nav='Service Areas', hero='chain', kicker='Areas &#183; Broward County',
   title='Fence Service Areas in Broward & South Florida',
-  desc='Local fence contractor serving South Florida: Hollywood, Fort Lauderdale, Pembroke Pines, Miramar, Davie, Weston, Coral Springs, Plantation and all of Broward County.',
+  desc='Local fence contractor serving South Florida: Hollywood, Fort Lauderdale, Pembroke Pines, Miramar, Davie, Weston, Coral Springs, Plantation and Broward.',
   h1='Your local fence contractor <em>in South Florida.</em>',
   sub='Based in Hollywood, FL. Serving all of Broward County.',
   body=lambda: f'''<p>We are a local fence company, not a national lead service. Our shop is at 1331 N 70th Way in Hollywood, and our own crew installs every fence. That keeps estimates fast and quality consistent across South Florida.</p>
