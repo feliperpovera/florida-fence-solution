@@ -1,6 +1,7 @@
 # City landing pages for Squarespace (one code block per page). Reuses the scoped CSS from block-a.html.
 import re, os, json
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
+from brand import REVIEWS, SITE, ES, lang_switch, hreflang
 B = 'https://feliperpovera.github.io/florida-fence-solution/'
 css = open('block-a.html').read()
 css = css[:css.index('</style>') + 8]
@@ -132,7 +133,7 @@ HCALL = '<a class="btn btn-glass h-call" href="tel:+19543714879"><svg width="16"
 
 HEAD = f'''<header class="site-header"><div class="wrap"><a class="logo" href="/" aria-label="Florida Fence Solution, home"><img src="{B}img/logo.png" alt="Florida Fence Solution" width="69" height="44"></a>
 <nav aria-label="Main"><ul><li><a href="/residential-fence-solutions">Fences</a></li><li><a href="/fence-company-reviews">Reviews</a></li><li><a href="/fence-installation-process">Process</a></li><li><a href="/service-areas">Areas</a></li><li><a href="/fence-faq">FAQ</a></li><li><a href="/blog">Blog</a></li></ul></nav>
-<div class="h-right">{HCALL}<a class="btn btn-accent" href="/#estimate">Free estimate</a></div></div></header>'''
+<div class="h-right">@@LANG@@{HCALL}<a class="btn btn-accent" href="/#estimate">Free estimate</a></div></div></header>'''
 
 SVC_NAV = [('vinyl-pvc-fence-installation', 'Vinyl &amp; PVC fences'), ('aluminum-pool-fence-installation', 'Aluminum &amp; pool fences'),
  ('wood-fence-installation', 'Wood fences'), ('chain-link-fence-installation', 'Chain-link fences'), ('fence-repair', 'Fence repair')]
@@ -165,7 +166,7 @@ def page(c):
 <h1>Fence company in {n}, FL <em>built for Florida weather.</em></h1>
 <p class="sub">{c['angle']}</p>
 <div class="ctas"><a class="btn btn-accent" href="/#estimate">Get a free estimate <span class="arr" aria-hidden="true">&#8594;</span></a><a class="btn btn-glass" href="tel:+19543714879">Call (954) 371-4879</a></div>
-<a class="rating" href="/#reviews"><b>5.0</b><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>17 Google reviews</span></a>
+<a class="rating" href="/#reviews"><b>5.0</b><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>{REVIEWS} Google reviews</span></a>
 </div></div></section>
 <div id="quote" class="q-anchor"></div>
 
@@ -202,11 +203,18 @@ def page(c):
 {foot(wa)}
 </div>'''
 
+def en_finish(html, slug):
+    # language pill + footer link to the same page in Spanish; head snippet (hreflang) for Page Header Code Injection
+    os.makedirs('head', exist_ok=True)
+    open(f'head/{slug or "new-home"}.html', 'w').write(hreflang(slug, 'en'))
+    return html.replace('@@LANG@@', lang_switch('en', slug)).replace('href="/cercas-en-broward"', f'href="/{ES[slug]}"')
+
 os.makedirs('cities', exist_ok=True)
 meta = []
 for c in C:
     html = css + '\n' + page(c)
-    html = html.replace('loading="lazy"', 'loading="lazy" fetchpriority="low"').replace('href="/#estimate"', 'href="#quote"').encode('ascii', 'xmlcharrefreplace').decode()
+    html = html.replace('loading="lazy"', 'loading="lazy" fetchpriority="low"').replace('href="/#estimate"', 'href="#quote"')
+    html = en_finish(html, f'fence-company-{c["slug"]}-fl').encode('ascii', 'xmlcharrefreplace').decode()
     assert html.count('<div') == html.count('</div'), c['slug']
     open(f'cities/{c["slug"]}.html', 'w').write(html)
     meta.append(dict(slug=f'fence-company-{c["slug"]}-fl', title=(t if len(t := f'Fence Company in {c["name"]}, FL | Florida Fence Solution') <= 60 else t.replace(' in ', ' ', 1)),

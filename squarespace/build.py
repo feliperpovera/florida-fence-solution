@@ -2,6 +2,7 @@
 # Output: block-a.html (styles + page up to the estimate section), block-b.html (footer + floats).
 # A native Squarespace Form block sits between them.
 import re, os
+from brand import REVIEWS, LANG_CSS, lang_switch
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 B = 'https://feliperpovera.github.io/florida-fence-solution/'
 s = open('index.html').read()
@@ -135,7 +136,7 @@ body:not(.sqs-edit-mode-active) #header,body:not(.sqs-edit-mode-active) .header,
 .fe-block:has(.sqs-block-form) button[type=submit],.fe-block:has(.sqs-block-form) input[type=submit]{width:100%!important;background:#f0ad3d!important;color:#111!important;border:0!important;border-radius:999px!important;min-height:52px;font-weight:700!important;font-size:1rem!important}
 .fe-block:has(.sqs-block-form) .sqs-block-content::after{content:"No spam. No obligation.";display:block;text-align:center;color:#b9b2a8;font-size:.85rem;margin-top:10px}
 '''
-css = open('squarespace/fontface.css').read().strip() + '\n' + extra + css
+css = open('squarespace/fontface.css').read().strip() + '\n' + extra + css + '\n' + LANG_CSS
 css = re.sub(r'[^\x00-\x7f]', lambda m: '\\%x ' % ord(m.group(0)), css)
 # minify
 css = re.sub(r'/\*.*?\*/', '', css, flags=re.S)
@@ -146,7 +147,8 @@ css = re.sub(r'\s*([{};,])\s*', r'\1', css)
 h = body
 h = re.sub(r'<script>.*?</script>', '', h, flags=re.S)
 h = re.sub(r'<a class="btn btn-accent" href="#top" style="position:absolute;left:-9999px.*?</a>', '', h, flags=re.S)
-h = re.sub(r'<span class="lang".*?</span>\s*', '', h, flags=re.S)
+h = re.sub(r'<span class="lang".*?</span>\s*', lang_switch('en', ''), h, flags=re.S)
+h = re.sub(r'\b17(?= (Google )?reviews)', str(REVIEWS), h)
 h = h.replace('<header class="site-header" id="header">', '<header class="site-header">')
 h = h.replace('<main id="top">', '').replace('</main>', '')
 h = h.replace('<footer>', '<div class="ffs-foot">').replace('</footer>', '</div>')

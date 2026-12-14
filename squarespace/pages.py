@@ -38,7 +38,7 @@ def svc_list():
 def rel(links):
     return ''.join(f'<a href="{u}">{t}</a>' for u, t in links)
 
-REVIEWS = [
+REVIEW_QUOTES = [
  ('A. V.', 'Highly recommend them, family run business. Ethan and his dad were fantastic to deal with. Gave me a great price on a durafence for my backyard. The work took 2 days and was excellent and professional.'),
  ('Alexander O.', 'Ethan was fantastic to work with. He was very friendly, responsive, and able to come out the same day, which I really appreciated. He quickly took care of our fence repair and made the whole process easy and stress-free.'),
  ('Michael B.', 'Ethan and the Team were Amazing! They worked with me, and I got exactly what i was looking for! We love our new fence! Very professional, Highly Recommended!'),
@@ -181,8 +181,8 @@ PAGES = [
   h1='5.0 stars on Google. <em>Every single review.</em>',
   sub='What homeowners in Hollywood, Fort Lauderdale and across Broward say about working with our family business.',
   body=lambda: f'''<p>Looking for the best fence company in Fort Lauderdale, Hollywood or anywhere in Broward? Don't take our word for it. These are real Google reviews from our customers.</p>
-<div class="rv-grid">{''.join(f'<div class="rv"><span class="st" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>&#8220;{t}&#8221;</p><b>{n}</b><span class="meta">Google review</span></div>' for n, t in REVIEWS)}</div>
-<p style="margin-top:24px"><a href="https://maps.google.com/?cid=273622298774698385" target="_blank" rel="noopener">Read all 17 reviews on Google Maps &#8594;</a></p>
+<div class="rv-grid">{''.join(f'<div class="rv"><span class="st" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>&#8220;{t}&#8221;</p><b>{n}</b><span class="meta">Google review</span></div>' for n, t in REVIEW_QUOTES)}</div>
+<p style="margin-top:24px"><a href="https://maps.google.com/?cid=273622298774698385" target="_blank" rel="noopener">Read all {REVIEWS} reviews on Google Maps &#8594;</a></p>
 <h2>Why customers recommend us</h2>
 <ul><li><b>Family-owned.</b> You deal directly with the owners, Ethan and his dad.</li><li><b>Fast response.</b> Estimates often the same week, sometimes the same day.</li><li><b>Clean, professional work.</b> Most installs take 1 to 3 days.</li><li><b>Permits handled.</b> We file with your city and build to code.</li></ul>
 <p>Ready to be our next 5-star review? See the <a href="/fence-installation-process">installation process</a> or <a href="/residential-fence-solutions">the fences we install</a>.</p>''',
@@ -277,7 +277,7 @@ os.makedirs('pages', exist_ok=True)
 pmeta = []
 for p in out:
     by = f'<p class="meta">By Florida Fence Solution &#183; {p["date"]}</p>' if 'date' in p else ''
-    html = (css + '\n' + gpage(p, by)).replace('loading="lazy"', 'loading="lazy" fetchpriority="low"').encode('ascii', 'xmlcharrefreplace').decode()
+    html = en_finish((css + '\n' + gpage(p, by)).replace('loading="lazy"', 'loading="lazy" fetchpriority="low"'), p['slug']).encode('ascii', 'xmlcharrefreplace').decode()
     assert html.count('<div') == html.count('</div'), p['slug']
     open(f'pages/{p["slug"]}.html', 'w').write(html)
     pmeta.append(dict(slug=p['slug'], nav=p['nav'], title=p['title'], desc=p['desc']))

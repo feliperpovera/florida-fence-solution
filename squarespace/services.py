@@ -146,7 +146,7 @@ def spage(s):
 <h1>{s['h1']}</h1>
 <p class="sub">{s['sub']}</p>
 <div class="ctas"><a class="btn btn-accent" href="/#estimate">Get a free estimate <span class="arr" aria-hidden="true">&#8594;</span></a><a class="btn btn-glass" href="tel:+19543714879">Call (954) 371-4879</a></div>
-<a class="rating" href="/#reviews"><b>5.0</b><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>17 Google reviews</span></a>
+<a class="rating" href="/#reviews"><b>5.0</b><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>{REVIEWS} Google reviews</span></a>
 </div></div></section>
 <div id="quote" class="q-anchor"></div>
 
@@ -226,7 +226,7 @@ for x in L:
 os.makedirs('services', exist_ok=True)
 smeta = []
 for s in S + L:
-    html = (css + '\n' + spage(s)).replace('loading="lazy"', 'loading="lazy" fetchpriority="low"').replace('href="/#estimate"', 'href="#quote"').encode('ascii', 'xmlcharrefreplace').decode()
+    html = en_finish((css + '\n' + spage(s)).replace('loading="lazy"', 'loading="lazy" fetchpriority="low"').replace('href="/#estimate"', 'href="#quote"'), s['slug']).encode('ascii', 'xmlcharrefreplace').decode()
     assert html.count('<div') == html.count('</div'), s['slug']
     open(f'services/{s["slug"]}.html', 'w').write(html)
     smeta.append(dict(slug=s['slug'], ad_group=s['ag'], title=s['title'], desc=s['desc']))
