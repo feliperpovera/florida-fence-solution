@@ -155,7 +155,7 @@ TR_PAGE = [
  ('>Guides</h3><a href="/blog">Fence blog</a><a href="/fence-faq">Fence FAQ</a>', '>Gu&#237;as</h3><a href="/blog">Blog de cercas</a><a href="/fence-faq">Preguntas frecuentes</a>')]
 
 LINKS = {f'href="/{en}"': f'href="/{es}"' for en, es in ES.items() if en}
-LINKS.update({'href="/"': 'href="/es"', 'href="/#estimate"': 'href="/es#quote"', 'href="/#reviews"': 'href="/es/resenas"',
+LINKS.update({'href="/"': 'href="/es/inicio"', 'href="/#estimate"': 'href="/es/inicio#quote"', 'href="/#reviews"': 'href="/es/resenas"',
   'href="/#areas"': 'href="/es/areas-de-servicio"', 'href="/#catalog-pvc"': f'href="/{ES["vinyl-pvc-fence-installation"]}"',
   'href="/#catalog-wood"': f'href="/{ES["wood-fence-installation"]}"', 'href="/#catalog-chain-link"': f'href="/{ES["chain-link-fence-installation"]}"',
   'href="/#catalog-aluminum"': f'href="/{ES["aluminum-pool-fence-installation"]}"'})
@@ -201,7 +201,7 @@ def biz(full=False):
 
 def ld(en_slug, title, desc, name, html, kind='page', area=None, post=None):
     u = url(ES[en_slug]); g = [biz(en_slug == '')]
-    crumbs = [('Inicio', url('es'))] + ([('Blog', url('es/blog'))] if kind == 'post' else []) + ([(name, u)] if en_slug else [])
+    crumbs = [('Inicio', url('es/inicio'))] + ([('Blog', url('es/blog'))] if kind == 'post' else []) + ([(name, u)] if en_slug else [])
     g.append({'@type': 'WebPage', '@id': u + '#webpage', 'url': u, 'name': title, 'description': desc, 'inLanguage': 'es',
               'about': {'@id': BIZ_ID}, 'breadcrumb': {'@id': u + '#breadcrumb'}})
     g.append({'@type': 'BreadcrumbList', '@id': u + '#breadcrumb', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': x} for i, (n, x) in enumerate(crumbs)]})

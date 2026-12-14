@@ -5,7 +5,7 @@ SITE = 'https://www.floridafencesolution.com'
 
 # English slug ('' = home, served from /new-home) -> Spanish slug
 ES = {
- '': 'es',
+ '': 'es/inicio',
  'vinyl-pvc-fence-installation': 'es/cercas-de-pvc',
  'aluminum-pool-fence-installation': 'es/cercas-de-aluminio',
  'wood-fence-installation': 'es/cercas-de-madera',

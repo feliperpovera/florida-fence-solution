@@ -1,13 +1,13 @@
 [
  {
   "en": "/new-home (/)",
-  "es": "/es",
+  "es": "/es/inicio",
   "kind": "home",
   "nav": "Inicio (ES)",
   "title": "Compañía de Cercas en Broward, FL | Florida Fence Solution",
   "desc": "Compañía de cercas en el condado de Broward: PVC, aluminio, madera y ciclón con permisos y HOA incluidos. Hablamos español. Florida Fence Solution.",
-  "file": "squarespace/es/portada.html",
-  "head": "squarespace/es/head/portada.html"
+  "file": "squarespace/es/inicio.html",
+  "head": "squarespace/es/head/inicio.html"
  },
  {
   "en": "/fence-company-hollywood-fl",
