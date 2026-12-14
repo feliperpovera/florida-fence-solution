@@ -165,6 +165,16 @@ ES_CSS = '''<style>
 .fluid-engine:has(.ffs[lang=es]) .fe-block:has(.sqs-block-form) .form-wrapper::before{content:"Respondemos el mismo d\\ED a. We speak English."}
 .fluid-engine:has(.ffs[lang=es]) .fe-block:has(.sqs-block-form) .sqs-block-content::after{content:"Sin spam. Sin compromiso."}
 </style>'''
+FORM_ES = '''<script>/* ffs-form-es: traduce solo el texto visible del formulario; los valores enviados no cambian */
+(function(){var T={"Name":"Nombre","First Name":"Nombre","Last Name":"Apellido","Email":"Correo electrónico","Phone":"Teléfono","City":"Ciudad","Fence type":"Tipo de cerca","Project details (optional)":"Detalles del proyecto (opcional)","(required)":"(obligatorio)","Select an option":"Seleccione una opción","e.g. Weston":"ej. Weston","Aluminum":"Aluminio","PVC Vinyl":"PVC (vinil)","Wood (horizontal, board-on-board, shadowbox, stockade)":"Madera (horizontal, board-on-board, shadowbox, stockade)","Black Chain-Link":"Ciclón negro","Not sure yet":"Aún no sé","Get My Free Estimate":"Quiero mi cotización gratis","Submit":"Enviar","Thank you!":"¡Gracias! Le respondemos hoy mismo.","Country":"País"},
+R=[[/^(.+) is required\\.?$/,function(m,a){return (T[a]||a)+" es obligatorio."}],[/^Email is not valid.*$/i,function(){return "El correo no es válido."}],[/^Phone number .*invalid.*$/i,function(){return "El teléfono no es válido."}]];
+function tr(t){var k=t.trim();if(!k)return null;if(T[k])return t.replace(k,T[k]);for(var i=0;i<R.length;i++)if(R[i][0].test(k))return t.replace(k,k.replace(R[i][0],R[i][1]));return null}
+function run(root){root.querySelectorAll(".sqs-block-form, .form-wrapper").forEach(function(f){var w=document.createTreeWalker(f,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){var v=tr(n.nodeValue);if(v!==null&&v!==n.nodeValue)n.nodeValue=v}
+f.querySelectorAll("[placeholder]").forEach(function(e){var v=tr(e.getAttribute("placeholder"));if(v)e.setAttribute("placeholder",v)});
+f.querySelectorAll("input[type=submit][value]").forEach(function(e){var v=tr(e.value);if(v)e.value=v})})}
+function go(){run(document);new MutationObserver(function(){run(document)}).observe(document.body,{childList:true,subtree:true,characterData:true})}
+document.readyState=="loading"?document.addEventListener("DOMContentLoaded",go):go()})();</script>
+'''
 strip = lambda t: H.unescape(re.sub('<[^>]+>', '', t)).strip()
 
 def es_finish(body, en_slug, extra=()):
@@ -216,7 +226,7 @@ def ld(en_slug, title, desc, name, html, kind='page', area=None, post=None):
         g.append({'@type': 'FAQPage', '@id': u + '#faq', 'inLanguage': 'es', 'mainEntity': [{'@type': 'Question', 'name': strip(q), 'acceptedAnswer': {'@type': 'Answer', 'text': strip(a)}} for q, a in qa]})
     j = json.dumps({'@context': 'https://schema.org', '@graph': g}, ensure_ascii=False, indent=1).replace('</', '<\\/')
     json.loads(j)
-    return hreflang(en_slug, 'es') + f'<script type="application/ld+json">\n{j}\n</script>\n'
+    return hreflang(en_slug, 'es') + f'<script type="application/ld+json">\n{j}\n</script>\n' + FORM_ES
 
 # ---------- build ----------
 os.makedirs('es/head', exist_ok=True)
