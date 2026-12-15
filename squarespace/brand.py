@@ -38,12 +38,17 @@ def lang_switch(lang, en_slug):
     return (f'<span class="lang" role="group" aria-label="Idioma"><a href="/{en_slug}" lang="en" hreflang="en" aria-label="View this page in English">EN</a>'
             f'<span class="on" aria-current="true">ES</span></span>')
 
+OG = 'https://feliperpovera.github.io/florida-fence-solution/img/og-logo.jpg'
+OG_IMG = (f'<meta property="og:image" content="{OG}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+          f'<meta name="twitter:image" content="{OG}">\n')
 def hreflang(en_slug, lang):
     en, es = url(en_slug), url(ES[en_slug])
     loc, alt = ('en_US', 'es_US') if lang == 'en' else ('es_US', 'en_US')
     return (f'<link rel="alternate" hreflang="en" href="{en}">\n<link rel="alternate" hreflang="es" href="{es}">\n'
             f'<link rel="alternate" hreflang="x-default" href="{en}">\n'
-            f'<meta property="og:locale" content="{loc}">\n<meta property="og:locale:alternate" content="{alt}">\n')
+            f'<meta property="og:locale" content="{loc}">\n<meta property="og:locale:alternate" content="{alt}">\n'
+            + ('' if (en_slug, lang) == ('', 'en') else OG_IMG)  # the English home already gets its image from Squarespace
+            + ("<script>document.documentElement.lang='es'</script>\n" if lang == 'es' else ''))  # Squarespace fixes lang=en-US site-wide
 
 # CSS for the pill as links (index.html styles it for buttons)
 LANG_CSS = ('.ffs .lang a,.ffs .lang span.on{color:#fff;padding:6px 11px;border-radius:999px;font:700 .78rem var(--f);letter-spacing:.04em;min-width:38px;min-height:32px;display:inline-grid;place-items:center;text-decoration:none}'
