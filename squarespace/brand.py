@@ -1,5 +1,5 @@
 # Shared business facts and the English <-> Spanish page map. Used by build.py and cities.py (and the files it runs).
-REVIEWS = 22          # Google reviews (checked 14 Dec 2026). Change here, then rerun build.py and cities.py.
+REVIEWS = 24          # Google reviews (checked 14 Dec 2026). Change here, then rerun build.py and cities.py.
 RATING = '5.0'
 SITE = 'https://www.floridafencesolution.com'
 
